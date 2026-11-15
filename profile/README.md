@@ -59,6 +59,6 @@ The full table, with what each row does and does not say, is in the [Busbar READ
 | [store-postgres](https://github.com/GetBusbar/store-postgres) · [store-mysql](https://github.com/GetBusbar/store-mysql) · [store-sqlite](https://github.com/GetBusbar/store-sqlite) · [store-valkey](https://github.com/GetBusbar/store-valkey) | Governance state, shared across a cluster. |
 | [auth-oidc](https://github.com/GetBusbar/auth-oidc) · [auth-github](https://github.com/GetBusbar/auth-github) · [auth-ldap](https://github.com/GetBusbar/auth-ldap) · [hashicorp-vault](https://github.com/GetBusbar/hashicorp-vault) | Identity and secrets, wired to what you already run. |
 | [headroom-hook](https://github.com/GetBusbar/headroom-hook) · [webrequest-hook](https://github.com/GetBusbar/webrequest-hook) | Your own code on the normalized request path. |
-| [benchmarking](https://github.com/GetBusbar/benchmarking) · [validate-action](https://github.com/GetBusbar/validate-action) | The neutral harness behind onthebench.ai, and a config gate for CI. |
+| [benchmarking](https://github.com/GetBusbar/benchmarking) | The neutral harness behind onthebench.ai. |
 
 Docs at **[getbusbar.com](https://getbusbar.com)**, agent-readable at [llms.txt](https://getbusbar.com/llms.txt).
