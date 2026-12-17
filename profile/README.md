@@ -1,6 +1,6 @@
 <!--
   This file is the GitHub ORG PROFILE readme. It renders at https://github.com/GetBusbar
-  only when it lives in the private repo GetBusbar/.github at the path profile/README.md.
+  only when it lives in GetBusbar/.github at the path profile/README.md.
 
   To publish: copy this file to profile/README.md in GetBusbar/.github, and copy the
   org-profile/assets/ directory next to it as profile/assets/. The image paths below are
@@ -45,20 +45,21 @@ That request left as OpenAI, may have been served by Anthropic, and came back as
   <img src="assets/field-light.svg" alt="Wire protocol pairs served, idle resident memory and container image size, comparing Busbar with LiteLLM, Kong and Portkey.">
 </picture>
 
-Same box, same harness, same day, published cell by cell with its own verdict and reason at [onthebench.ai](https://onthebench.ai). Busbar served all 36 ingress and upstream wire-protocol pairs where LiteLLM served 8, Portkey 8 and Kong 4, at 7.3 MiB idle and 5.74 MB of compressed image against 360.77 MB for LiteLLM's.
+Same box, same harness, same day, published cell by cell with its own verdict and reason at [onthebench.ai](https://onthebench.ai). In the 2026-08-03 Busbar 1.5.1 snapshot, Busbar served all 36 ingress and upstream wire-protocol pairs where LiteLLM served 8, Portkey 8 and Kong 4, at 7.3 MiB idle and 5.74 MiB of compressed image against 360.77 MiB for LiteLLM's.
 
-The full table, with what each row does and does not say, is in the [Busbar README](https://github.com/GetBusbar/busbar#why-not-litellm-kong-or-portkey).
+The full table, with what each row does and does not say, is in the [Busbar README](https://github.com/GetBusbar/busbar#a-boundary-not-just-a-proxy).
 
 ## Repositories
 
 | | |
 |---|---|
 | **[Busbar](https://github.com/GetBusbar/busbar)** | The gateway. One static Rust binary, Apache-2.0. |
-| [helm-charts](https://github.com/GetBusbar/helm-charts) · [terraform-provider-busbar](https://github.com/GetBusbar/terraform-provider-busbar) · [pulumi-busbar](https://github.com/GetBusbar/pulumi-busbar) · [provider-busbar](https://github.com/GetBusbar/provider-busbar) | Deploy it: Helm, Terraform, Pulumi, Crossplane. |
-| [busbar-admin](https://github.com/GetBusbar/busbar-admin) · [busbar-go](https://github.com/GetBusbar/busbar-go) · [busbar-python](https://github.com/GetBusbar/busbar-python) · [busbar-js](https://github.com/GetBusbar/busbar-js) | Drive the admin API: a CLI and typed clients. |
-| [store-postgres](https://github.com/GetBusbar/store-postgres) · [store-mysql](https://github.com/GetBusbar/store-mysql) · [store-sqlite](https://github.com/GetBusbar/store-sqlite) · [store-valkey](https://github.com/GetBusbar/store-valkey) | Governance state, shared across a cluster. |
-| [auth-oidc](https://github.com/GetBusbar/auth-oidc) · [auth-github](https://github.com/GetBusbar/auth-github) · [auth-ldap](https://github.com/GetBusbar/auth-ldap) · [hashicorp-vault](https://github.com/GetBusbar/hashicorp-vault) | Identity and secrets, wired to what you already run. |
-| [headroom-hook](https://github.com/GetBusbar/headroom-hook) · [webrequest-hook](https://github.com/GetBusbar/webrequest-hook) | Your own code on the normalized request path. |
+| [busbar-deploy-helm](https://github.com/GetBusbar/busbar-deploy-helm) · [terraform-provider-busbar](https://github.com/GetBusbar/terraform-provider-busbar) · [busbar-iac-pulumi](https://github.com/GetBusbar/busbar-iac-pulumi) · [busbar-iac-crossplane](https://github.com/GetBusbar/busbar-iac-crossplane) · [homebrew-busbar](https://github.com/GetBusbar/homebrew-busbar) · [busbar-dist-scoop](https://github.com/GetBusbar/busbar-dist-scoop) | Deploy and install it: Helm, Terraform, Pulumi, Crossplane, Homebrew, Scoop. |
+| [busbar-cli-admin](https://github.com/GetBusbar/busbar-cli-admin) · [busbar-go](https://github.com/GetBusbar/busbar-go) · [busbar-python](https://github.com/GetBusbar/busbar-python) · [busbar-js](https://github.com/GetBusbar/busbar-js) | Drive the admin API: a CLI and typed clients. |
+| [busbar-plane-llm](https://github.com/GetBusbar/busbar-plane-llm) · [busbar-plane-mcp](https://github.com/GetBusbar/busbar-plane-mcp) · [busbar-plane-a2a](https://github.com/GetBusbar/busbar-plane-a2a) · [busbar-plane-decisions](https://github.com/GetBusbar/busbar-plane-decisions) · [busbar-plane-streaming](https://github.com/GetBusbar/busbar-plane-streaming) | Protocol planes: LLM, MCP, A2A, Decisions, and Streaming. |
+| [busbar-store-postgres](https://github.com/GetBusbar/busbar-store-postgres) · [busbar-store-mysql](https://github.com/GetBusbar/busbar-store-mysql) · [busbar-store-sqlite](https://github.com/GetBusbar/busbar-store-sqlite) · [busbar-store-valkey](https://github.com/GetBusbar/busbar-store-valkey) · [busbar-store-memory](https://github.com/GetBusbar/busbar-store-memory) | Governance state, shared across a cluster or in memory. |
+| [busbar-auth-oidc](https://github.com/GetBusbar/busbar-auth-oidc) · [busbar-auth-oauth](https://github.com/GetBusbar/busbar-auth-oauth) · [busbar-auth-github](https://github.com/GetBusbar/busbar-auth-github) · [busbar-auth-ldap](https://github.com/GetBusbar/busbar-auth-ldap) · [busbar-auth-sigv4](https://github.com/GetBusbar/busbar-auth-sigv4) · [busbar-secret-vault](https://github.com/GetBusbar/busbar-secret-vault) | Identity and secrets, wired to what you already run. |
+| [busbar-hook-webrequest](https://github.com/GetBusbar/busbar-hook-webrequest) · [busbar-hook-complexity](https://github.com/GetBusbar/busbar-hook-complexity) · [busbar-hook-ranking](https://github.com/GetBusbar/busbar-hook-ranking) · [busbar-export-otlp](https://github.com/GetBusbar/busbar-export-otlp) · [busbar-export-prometheus](https://github.com/GetBusbar/busbar-export-prometheus) | Hooks and telemetry exporters on the normalized request path. |
 | [benchmarking](https://github.com/GetBusbar/benchmarking) | The neutral harness behind onthebench.ai. |
 
 Docs at **[getbusbar.com](https://getbusbar.com)**, agent-readable at [llms.txt](https://getbusbar.com/llms.txt).
